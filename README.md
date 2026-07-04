@@ -1,0 +1,1 @@
+Expense & Health Tracker is a web application built using HTML, CSS, and JavaScript. It helps users manage their daily expenses and health activities in one place. The project features a clean, responsive interface with separate sections for expense tracking and health tracking, making it simple, organized, and user-friendly.
