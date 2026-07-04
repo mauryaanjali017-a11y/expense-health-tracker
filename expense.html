@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Expense Tracker</title>
+
+<link rel="stylesheet" href="expense.css">
+<link rel="stylesheet" href="expense.js">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- BACKGROUND -->
+    <div class="background">
+<img src="background.jpg" alt="Background Image">
+</div>
+
+
+<div class="container">
+
+<h1>Expense Tracker</h1>
+
+<!-- Dashboard -->
+
+<div class="dashboard">
+
+<div class="box">
+<h3>Monthly Budget</h3>
+<h2 id="budgetDisplay">₹0</h2>
+</div>
+
+<div class="box">
+<h3>Total Spent</h3>
+<h2 id="spentDisplay">₹0</h2>
+</div>
+
+<div class="box">
+<h3>Remaining</h3>
+<h2 id="remainingDisplay">₹0</h2>
+</div>
+
+</div>
+
+<!-- Budget -->
+
+<div class="card">
+
+<h2>Set Monthly Budget</h2>
+
+<div class="row">
+
+<input
+type="month"
+id="budgetMonth">
+
+<input
+type="number"
+id="budgetInput"
+placeholder="Enter Budget">
+
+<button id="saveBudget">
+Save Budget
+</button>
+
+<button id="editBudget">
+Edit Budget
+</button>
+
+</div>
+
+</div>
+
+<!-- Expense Form -->
+
+<div class="card">
+
+<h2>Add Expense</h2>
+
+<form id="expenseForm">
+
+<input
+type="text"
+id="expenseName"
+placeholder="Expense Name"
+required>
+
+<select id="category">
+
+<option>Food</option>
+<option>Travel</option>
+<option>Shopping</option>
+<option>Medical</option>
+<option>Bills</option>
+<option>Education</option>
+<option>Entertainment</option>
+<option>Other</option>
+
+</select>
+
+<input
+type="number"
+id="amount"
+placeholder="Amount"
+required>
+
+<label>Buying Date</label>
+
+<input
+type="date"
+id="buyDate">
+
+<label>Finish Date (Optional)</label>
+
+<input
+type="date"
+id="finishDate">
+
+<select id="payment">
+
+<option>Cash</option>
+<option>UPI</option>
+<option>Debit Card</option>
+<option>Credit Card</option>
+<option>Bank Transfer</option>
+
+</select>
+
+<textarea
+id="note"
+placeholder="Notes (Optional)">
+</textarea>
+
+<button type="submit">
+Add Expense
+</button>
+
+</form>
+
+</div>
+
+<!-- Search -->
+
+<div class="card">
+
+<input
+type="text"
+id="search"
+placeholder="Search Expense">
+
+</div>
+
+<!-- Expense Table -->
+
+<div class="card">
+
+<h2>Expense History</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Expense</th>
+<th>Category</th>
+<th>Amount</th>
+<th>Buying</th>
+<th>Finish</th>
+<th>Payment</th>
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="expenseTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<!-- Chart -->
+
+<div class="card">
+
+<h2>Monthly Report</h2>
+
+<canvas id="expenseChart"></canvas>
+
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="expense.js"></script>
+
+</body>
+
+</html>
